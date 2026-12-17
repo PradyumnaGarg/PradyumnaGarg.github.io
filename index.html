@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pradyumna Garg — if it bugs me twice, I build the fix</title>
+<title>Pradyumna Garg — I wanted to design buildings. I ended up building software.</title>
 <meta name="description" content="Pradyumna Garg is a software engineer in Pune who builds small, free, open-source apps for everyday annoyances: StayLive, NotchList and Ghar Kharcha.">
 <link rel="canonical" href="https://pradyumnagarg.com/">
 <meta property="og:url" content="https://pradyumnagarg.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Pradyumna Garg — if it bugs me twice, I build the fix">
+<meta property="og:title" content="Pradyumna Garg — I wanted to design buildings. I ended up building software.">
 <meta property="og:description" content="Software engineer in Pune. Small, free, open-source apps for everyday annoyances.">
 <meta name="twitter:card" content="summary">
 <meta name="color-scheme" content="dark">
@@ -16,7 +16,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308080a'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='-apple-system,Helvetica,Arial,sans-serif' font-size='34' font-weight='700' fill='%23f5f5f7'%3EP%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('intro-on');</script>
 <script type="application/ld+json">
 {
@@ -44,6 +44,8 @@
   --on-accent: #0a0a12;
   --sans: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --serif: "Instrument Serif", "Times New Roman", serif;
+  --hand: "Caveat", "Bradley Hand", cursive;
+  --chalk: #ece6d3;
   --mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
   --gutter: clamp(20px, 4vw, 56px);
 }
@@ -93,7 +95,7 @@ a { color: inherit; text-decoration: none; }
 .tag { font: 500 12.5px/1 var(--mono); letter-spacing: .04em; text-transform: uppercase; padding: 9px 13px; border: 1px solid var(--line-strong); border-radius: 999px; color: var(--muted); background: color-mix(in srgb, var(--bg) 60%, transparent); display: inline-flex; align-items: center; gap: 8px; }
 .tag .live { width: 7px; height: 7px; border-radius: 50%; background: #5be38f; animation: pulse 2.2s ease-out infinite; }
 @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(91,227,143,.6); } 100% { box-shadow: 0 0 0 10px rgba(91,227,143,0); } }
-h1 { font-weight: 640; font-size: clamp(46px, 10.4vw, 168px); line-height: .92; letter-spacing: -.055em; margin: 0 0 clamp(26px, 3.4vw, 46px); }
+h1 { font-weight: 640; font-size: clamp(40px, 8vw, 132px); line-height: .92; letter-spacing: -.055em; margin: 0 0 clamp(26px, 3.4vw, 46px); }
 h1 .serif { font-size: 1.06em; letter-spacing: -.04em; }
 .hero-row { display: grid; grid-template-columns: minmax(0, 620px) auto; gap: 32px; align-items: end; justify-content: space-between; }
 .lede { font-size: clamp(17px, 1.7vw, 21px); color: var(--muted); margin: 0; text-wrap: pretty; }
@@ -129,7 +131,7 @@ h2.big { font-weight: 620; font-size: clamp(40px, 7.4vw, 116px); line-height: .9
 .stat { padding: 28px 24px 0 0; }
 .stat + .stat { padding-left: 24px; border-left: 1px solid var(--line); }
 .stat .n { font-weight: 600; font-size: clamp(54px, 8vw, 124px); line-height: .9; letter-spacing: -.06em; }
-.stat .n .serif { font-size: .55em; vertical-align: top; margin: 0 .04em; }
+.stat .n .serif { font-size: .5em; vertical-align: baseline; margin: 0 .06em; letter-spacing: -.02em; }
 .stat p { margin: 14px 0 0; color: var(--muted); max-width: 240px; font-size: 15.5px; }
 
 .apps { display: grid; gap: 18px; }
@@ -211,7 +213,52 @@ h2.big { font-weight: 620; font-size: clamp(40px, 7.4vw, 116px); line-height: .9
 .posts .dot svg { width: 15px; height: 15px; }
 .posts a:hover .dot { background: var(--accent); color: var(--on-accent); border-color: var(--accent); transform: rotate(45deg); }
 
-footer { position: relative; overflow: hidden; border-top: 1px solid var(--line); padding-top: clamp(80px, 10vw, 150px); background: radial-gradient(900px 500px at 50% 120%, rgba(157,184,255,.2), transparent 65%); }
+.hand { font-family: var(--hand); font-weight: 700; color: var(--accent); position: relative; display: inline-block; font-size: 1.24em; line-height: .78; letter-spacing: -.01em; }
+.hand .w { padding: .1em .08em .18em; margin: -.1em -.08em -.18em; }
+.hand .ul { position: absolute; left: -2%; top: 100%; margin-top: .06em; width: 104%; height: .16em; overflow: visible; }
+.hand .ul path { fill: none; stroke: currentColor; stroke-width: max(3px, .032em); stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.rel { position: relative; }
+.note { position: absolute; z-index: 3; font: 700 clamp(21px, 1.9vw, 29px)/1.05 var(--hand); color: var(--chalk); rotate: var(--r, -4deg); white-space: nowrap; pointer-events: none; display: inline-flex; align-items: center; gap: 8px; }
+.note svg { width: 46px; height: 30px; flex: none; overflow: visible; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.note svg { rotate: var(--a, 0deg); }
+.note svg.fl { scale: -1 1; }
+.note.col { flex-direction: column; align-items: flex-end; gap: 4px; }
+
+.journey { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
+.jhead { position: sticky; top: 110px; }
+.jhead h2.big { margin-bottom: 0; }
+.steps { list-style: none; margin: 0; padding: 0; }
+.steps li { display: grid; grid-template-columns: 92px 1fr; gap: 20px; padding: clamp(20px, 2.4vw, 30px) 0; border-top: 1px solid var(--line); }
+.steps li:last-child { border-bottom: 1px solid var(--line); }
+.steps time { font-weight: 620; font-size: clamp(24px, 2.4vw, 34px); line-height: 1; letter-spacing: -.04em; color: var(--accent); }
+.steps h3 { margin: 0 0 6px; font-size: clamp(21px, 2.2vw, 29px); line-height: 1.1; letter-spacing: -.03em; font-weight: 600; }
+.steps p { margin: 0; color: var(--muted); max-width: 600px; }
+.steps p.ph { margin-top: 12px; padding: 10px 14px; border: 1px dashed var(--line-strong); border-radius: 10px; color: var(--faint); font: 400 13px/1.5 var(--mono); }
+
+.app .v { display: none; }
+@media (min-width: 861px) {
+  .apps { display: flex; gap: 14px; height: clamp(440px, 42vw, 580px); }
+  .app { display: block; flex: 1 1 0; min-width: 0; --iw: clamp(300px, 33vw, 440px); transition: flex-grow .7s cubic-bezier(.2,.8,.2,1), border-color .3s; }
+  .app.on { flex-grow: 5.2; }
+  .app .info { position: absolute; left: 0; top: 0; bottom: 0; width: var(--iw); z-index: 1; opacity: 0; pointer-events: none; transition: opacity .25s; }
+  .app.on .info { opacity: 1; transition-delay: .28s; }
+  .app .art { position: absolute; top: 0; right: 0; bottom: 0; left: 0; min-height: 0; transition: left .7s cubic-bezier(.2,.8,.2,1), filter .5s; filter: saturate(.55) brightness(.62); }
+  .app.on .art { left: var(--iw); filter: none; }
+  .app .v { display: block; position: absolute; left: 22px; bottom: 24px; z-index: 2; writing-mode: vertical-rl; rotate: 180deg; font-weight: 620; font-size: 27px; line-height: 1; letter-spacing: -.03em; white-space: nowrap; transition: opacity .25s .2s; }
+  .app.on .v { opacity: 0; transition-delay: 0s; }
+  .app:not(.on) .eq { opacity: 0; }
+}
+
+.sk { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: clamp(28px, 5vw, 80px); align-items: end; }
+.sk h2.big { margin-bottom: 24px; }
+.sk p { margin: 0 0 22px; color: var(--muted); max-width: 400px; }
+.sk .soon { color: var(--faint); display: inline-flex; padding: 9px 13px; border: 1px solid var(--line-strong); border-radius: 999px; }
+.skart > svg { width: 100%; height: auto; display: block; overflow: visible; }
+.skart > svg path { fill: none; stroke: var(--chalk); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.skart > svg path.win { stroke-width: 1.2; opacity: .7; }
+.skart > svg circle { fill: var(--accent); }
+
+footer { position: relative; overflow: hidden; border-top: 1px solid var(--line); padding-top: clamp(80px, 10vw, 150px); background: radial-gradient(900px 500px at 50% 120%, rgba(157,184,255,.12), transparent 65%); }
 footer h2 { font-weight: 620; font-size: clamp(44px, 8.4vw, 132px); line-height: .92; letter-spacing: -.05em; margin: 0 0 22px; }
 footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size: clamp(17px, 1.6vw, 20px); }
 .foot { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; color: var(--faint); margin-top: clamp(60px, 8vw, 110px); padding-bottom: 22px; }
@@ -230,6 +277,16 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
   .stat, .stat + .stat { padding: 24px 0; border-left: 0; border-bottom: 1px solid var(--line); }
   .role { grid-template-columns: 1fr; gap: 8px; }
   .skills { grid-template-columns: 1fr; }
+  .journey, .sk { grid-template-columns: 1fr; }
+  .jhead { position: relative; top: 0; }
+  .jhead .note { margin: 14px 0 8px; }
+  .steps li { grid-template-columns: 1fr; gap: 8px; }
+  .note { position: static; display: flex; rotate: -2deg; white-space: normal; margin: 16px 0 0; }
+  .note svg { display: none; }
+  .hero .note { margin: -12px 0 20px; }
+  h1 br { display: none; }
+  .ctas .note { order: 3; width: 100%; margin: 4px 0 0; }
+  .role .note { margin-top: 12px; }
   .posts a { grid-template-columns: 1fr auto; gap: 8px 16px; }
   .posts time { grid-column: 1 / -1; }
 }
@@ -271,9 +328,12 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
         <span class="tag">Pune, India</span>
         <span class="tag">Maker of small apps</span>
       </div>
-      <h1 data-split>If it bugs me twice,<br>I build the <span class="serif">fix.</span></h1>
+      <div class="rel">
+        <h1 data-split>I wanted to design <br>buildings. I ended up <br>building <span class="hand">software.<svg class="ul" viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 12 C40 3 82 17 122 9 S178 5 197 11"/></svg></span></h1>
+        <span class="note" data-note style="right: 3%; bottom: 24%; --r: -5deg"><svg viewBox="0 0 46 30" class="fl" style="--a: 45deg" aria-hidden="true"><path pathLength="1" d="M2 20 C14 4 30 4 43 16 M43 16 l-10 -1 M43 16 l0 -10"/></svg><span>usually over a weekend</span></span>
+      </div>
       <div class="hero-row">
-        <p class="lede" data-fade>I'm Pradyumna, a <b>software engineer at Contentstack</b> with six years of shipping product across the stack. After hours I make <b>small, free apps</b> for my Mac, my family, and anyone with the same itch.</p>
+        <p class="lede" data-fade>I'm Pradyumna, a <b>software engineer at Contentstack</b>, based in Pune. I nearly became an architect, and I still treat code like a drawing: something worth getting right. After work I make <b>small, free apps</b> for the people around me.</p>
         <div class="ctas" data-fade>
           <a class="btn solid" href="#apps" data-magnet>See what I've built <span class="dot"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
           <a class="btn line" href="https://github.com/PradyumnaGarg" rel="me" data-magnet>GitHub <span class="dot"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
@@ -297,8 +357,8 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
 
   <section class="manifesto sec pad">
     <div class="inner">
-      <div class="label mono"><b>(01)</b> How I work</div>
-      <p data-words>I don't start with a market. I start with a small <span class="serif">annoyance:</span> a lock screen that feels dead, a priority list I never open, a monthly budget my family needs to share. Then I build the smallest thing that makes it go away, polish it until it feels <span class="serif">right,</span> and give it away.</p>
+      <div class="label mono"><b>(01)</b> Why I build</div>
+      <p data-words>I build for people I can <span class="serif">see.</span> My father was tracking the household budget in Excel, so I made him an app. Friends kept asking how my desktop was moving, so I shared the one I'd made for myself. If something near me is harder than it should be and I think I can fix it, I <span class="serif">try.</span></p>
       <div class="stats">
         <div class="stat" data-fade><div class="n"><span data-count="6">6</span><span class="serif">yrs</span></div><p>Building product professionally, front end to back end.</p></div>
         <div class="stat" data-fade><div class="n"><span data-count="3">3</span><span class="serif">apps</span></div><p>Shipped on my own time. Each one started as a personal itch.</p></div>
@@ -307,12 +367,35 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
     </div>
   </section>
 
+
+  <section id="journey" class="sec tight pad">
+    <div class="inner">
+      <div class="label mono"><b>(02)</b> Journey</div>
+      <div class="journey">
+        <div class="rel jhead">
+          <h2 class="big" data-split>How I got<br><span class="serif">here.</span></h2>
+          <span class="note" data-note style="left: 4%; top: 100%; margin-top: 20px; --r: 4deg"><svg viewBox="0 0 46 30" class="fl" style="--a: 90deg" aria-hidden="true"><path pathLength="1" d="M2 20 C14 4 30 4 43 16 M43 16 l-10 -1 M43 16 l0 -10"/></svg><span>Indore, then Pune</span></span>
+        </div>
+        <ol class="steps">
+          <li data-fade><time>2020</time><div><h3>First job, in Indore</h3><p>College was mostly theory, and it never really stuck with me. Building did. I joined a small startup and worked on bookkeeping, e-learning, fitness and a blockchain document checker, for real clients with real deadlines. I also started interviewing and mentoring there. After three years I wanted to know what happens to a product after it is handed over.</p></div></li>
+          <li data-fade><time>2023</time><div><h3>FlytBase, in Pune</h3><p>One product, used every day, for fleets of drones. I worked close to the hardware: live dashboards, video streaming, and the design system other developers built on. This is where I stopped wondering whether I could build something. I can, once I decide to.</p></div></li>
+          <li data-fade><time>2025</time><div><h3>Contentstack</h3><p>I joined for the team: engineers more senior than me, working on things I wanted to learn. It also gave me more time for my family. Here I see the side of software I hadn't before: releases, versioning, open source, security, and traffic large enough that small mistakes matter.</p></div></li>
+          <li data-fade><time>2026</time><div><h3>My own apps</h3><p>Every live wallpaper app I liked was paid, so I made StayLive. People kept asking how my desktop was moving, and that was encouragement enough to keep going. NotchList came from juggling too many things at once. Ghar Kharcha replaced my father's Excel sheet, and he actually uses it.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
   <section id="apps" class="sec tight pad">
     <div class="inner">
-      <div class="label mono"><b>(02)</b> Apps</div>
-      <h2 class="big" data-split>Three itches,<br><span class="serif">scratched.</span></h2>
+      <div class="label mono"><b>(03)</b> Apps</div>
+      <div class="rel">
+        <h2 class="big" data-split>If it bugs me twice,<br>I build the <span class="serif">fix.</span></h2>
+        <span class="note col" data-note style="right: 9%; bottom: -34px; --r: -3deg"><span>all three are free. no catch.</span><svg viewBox="0 0 46 30" class="" style="--a: 45deg" aria-hidden="true"><path pathLength="1" d="M2 20 C14 4 30 4 43 16 M43 16 l-10 -1 M43 16 l0 -10"/></svg></span>
+      </div>
       <div class="apps">
-        <a class="app" href="https://staylive.pradyumnagarg.com/" data-tilt data-fade>
+        <a class="app on" href="https://staylive.pradyumnagarg.com/" data-tilt data-fade>
+          <span class="v" aria-hidden="true">StayLive</span>
           <div class="info">
             <p class="idx mono"><span>01</span><span>macOS app</span></p>
             <h3>StayLive</h3>
@@ -323,6 +406,7 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
           <div class="art live"><img src="assets/staylive.png" alt="" width="120" height="120"><div class="eq" aria-hidden="true"><b></b><b></b><b></b><b></b></div></div>
         </a>
         <a class="app" href="https://notchlist.pradyumnagarg.com/" data-tilt data-fade>
+          <span class="v" aria-hidden="true">NotchList</span>
           <div class="info">
             <p class="idx mono"><span>02</span><span>macOS app</span></p>
             <h3>NotchList</h3>
@@ -333,6 +417,7 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
           <div class="art notch" aria-hidden="true"><div class="mac"><div class="n"><u></u><u></u><u></u><u></u></div></div></div>
         </a>
         <a class="app" href="https://kharcha.pradyumnagarg.com/" data-tilt data-fade>
+          <span class="v" aria-hidden="true">Ghar Kharcha</span>
           <div class="info">
             <p class="idx mono"><span>03</span><span>Installable web app</span></p>
             <h3>Ghar Kharcha</h3>
@@ -348,8 +433,10 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
 
   <section id="experience" class="sec tight pad">
     <div class="inner">
-      <div class="label mono"><b>(03)</b> Experience</div>
-      <h2 class="big" data-split>Six years,<br>three <span class="serif">teams.</span></h2>
+      <div class="label mono"><b>(04)</b> Experience</div>
+      <div class="rel">
+        <h2 class="big" data-split>Six years,<br>three <span class="serif">teams.</span></h2>
+      </div>
       <div class="xp">
         <div class="rail" aria-hidden="true"><i></i></div>
         <div class="role" data-fade>
@@ -375,6 +462,7 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
             <div class="what">Software developer</div>
             <p>Client projects end to end: scoping, architecture, schema design and delivery. Employee of the year.</p>
           </div>
+          <span class="note" data-note style="left: min(56%, 640px); top: 26%; --r: -4deg"><svg viewBox="0 0 46 30" class="fl" style="--a: 45deg" aria-hidden="true"><path pathLength="1" d="M2 20 C14 4 30 4 43 16 M43 16 l-10 -1 M43 16 l0 -10"/></svg><span>this one taught me to ship</span></span>
         </div>
       </div>
     </div>
@@ -382,7 +470,7 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
 
   <section id="skills" class="sec tight pad">
     <div class="inner">
-      <div class="label mono"><b>(04)</b> Skills</div>
+      <div class="label mono"><b>(05)</b> Skills</div>
       <h2 class="big" data-split>The <span class="serif">toolbox.</span></h2>
       <div class="skills">
         <div class="group" data-fade><h3>Languages and front end</h3><div class="chips"><span>TypeScript</span><span>JavaScript</span><span>React</span><span>Angular</span><span>HTML and CSS</span><span>Swift and SwiftUI</span></div></div>
@@ -393,9 +481,31 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
     </div>
   </section>
 
+
+  <section id="sketches" class="sec tight pad">
+    <div class="inner">
+      <div class="label mono"><b>(06)</b> Sketches</div>
+      <div class="sk">
+        <div>
+          <h2 class="big" data-split>Also, I<br><span class="serif">draw.</span></h2>
+          <p data-fade>Buildings, mostly, in pencil. The sketchbook is getting a site of its own.</p>
+          <span class="soon mono" data-fade>Sketchbook · coming soon</span>
+        </div>
+        <div class="skart rel">
+          <svg viewBox="0 0 600 210" aria-hidden="true">
+            <path class="line" pathLength="1" d="M10 196 H58 V112 H78 V96 H130 V112 H150 V196 H120 V152 Q105 128 90 152 V196 H170 V72 L205 30 L240 72 V196 H262 V132 H330 V196 H350 V122 C350 74 382 62 400 38 C418 62 450 74 450 122 V196 H480 V92 H500 V72 H520 V92 H540 V196 H590"/>
+            <path class="win" pathLength="1" d="M88 112 H120 M190 92 H220 V116 H190 Z M190 136 H220 V160 H190 Z M276 148 H292 V166 H276 Z M302 148 H318 V166 H302 Z M384 196 V158 Q400 136 416 158 V196 M400 38 V20 M498 112 H522 V132 H498 Z M498 150 H522 V170 H498 Z"/>
+            <circle r="4" opacity="0"/>
+          </svg>
+          <span class="note" data-note style="right: 5%; bottom: -24%; --r: 3deg"><svg viewBox="0 0 46 30" class="fl" style="--a: 90deg" aria-hidden="true"><path pathLength="1" d="M2 20 C14 4 30 4 43 16 M43 16 l-10 -1 M43 16 l0 -10"/></svg><span>real ones coming soon</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="writing" class="sec tight pad">
     <div class="inner">
-      <div class="label mono"><b>(05)</b> Writing</div>
+      <div class="label mono"><b>(07)</b> Writing</div>
       <h2 class="big" data-split>Things I had to<br><span class="serif">figure out.</span></h2>
       <div class="posts">
         <a data-fade href="https://pradyumnagarg.hashnode.dev/unleashing-the-power-of-generator-functions-in-javascript">
@@ -425,10 +535,13 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
 
 <footer id="contact" class="pad">
   <div class="inner">
-    <div class="label mono"><b>(06)</b> Contact</div>
-    <h2 data-split>Got an itch too?<br><span class="serif">Say hello.</span></h2>
+    <div class="label mono"><b>(08)</b> Contact</div>
+    <div class="rel">
+      <h2 data-split>Got an itch too?<br><span class="serif">Say hello.</span></h2>
+    </div>
     <p class="s" data-fade>Found a bug in one of the apps, have an idea for the next one, or want to build something together? Email reaches me fastest.</p>
-    <div class="ctas" data-fade>
+    <div class="ctas rel" data-fade>
+      <span class="note" data-note style="left: 300px; top: -40px; --r: -7deg"><svg viewBox="0 0 46 30" class="fl" style="--a: -10deg" aria-hidden="true"><path pathLength="1" d="M2 20 C14 4 30 4 43 16 M43 16 l-10 -1 M43 16 l0 -10"/></svg><span>I do reply :)</span></span>
       <a class="btn solid" href="mailto:pradumnagarg@gmail.com" data-magnet>pradumnagarg@gmail.com <span class="dot"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
       <a class="btn line" href="https://github.com/PradyumnaGarg" rel="me" data-magnet>GitHub <span class="dot"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
     </div>
@@ -467,9 +580,9 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
     ctx.clearRect(0, 0, W, H);
     const m = Math.max(W, H);
     const blobs = [
-      [W * (.78 + .08 * Math.sin(t * .23)), H * (.22 + .1 * Math.cos(t * .19)), m * .5, 'rgba(98,128,255,.30)'],
-      [W * (.18 + .1 * Math.cos(t * .17)), H * (.62 + .12 * Math.sin(t * .21)), m * .42, 'rgba(170,110,255,.20)'],
-      [W * (.55 + .12 * Math.sin(t * .13 + 2)), H * (.9 + .06 * Math.cos(t * .27)), m * .36, 'rgba(60,200,190,.12)'],
+      [W * (.78 + .08 * Math.sin(t * .23)), H * (.22 + .1 * Math.cos(t * .19)), m * .5, 'rgba(98,128,255,.15)'],
+      [W * (.18 + .1 * Math.cos(t * .17)), H * (.62 + .12 * Math.sin(t * .21)), m * .42, 'rgba(170,110,255,.09)'],
+      [W * (.55 + .12 * Math.sin(t * .13 + 2)), H * (.9 + .06 * Math.cos(t * .27)), m * .36, 'rgba(60,200,190,.07)'],
     ];
     for (const [x, y, r, c] of blobs) {
       const g = ctx.createRadialGradient(x, y, 0, x, y, r);
@@ -499,6 +612,14 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
   }
   const tick = now => { if (visible) draw(now); if (!reduce) requestAnimationFrame(tick); };
   requestAnimationFrame(tick);
+
+  const apps = [...document.querySelectorAll('.app')], wide = matchMedia('(min-width: 861px)');
+  const pick = a => apps.forEach(x => x.classList.toggle('on', x === a));
+  apps.forEach(a => {
+    a.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse' && wide.matches) pick(a); });
+    a.addEventListener('focus', () => pick(a));
+    a.addEventListener('click', e => { if (wide.matches && !a.classList.contains('on')) { e.preventDefault(); pick(a); } });
+  });
 
   if (!window.gsap || !window.ScrollTrigger || reduce) { root.classList.remove('intro-on'); return; }
   gsap.registerPlugin(ScrollTrigger);
@@ -561,11 +682,31 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
           w.appendChild(i); frag.appendChild(w);
         });
         n.replaceWith(frag);
-      } else if (n.nodeType === 1 && n.tagName !== 'BR') walk(n);
+      } else if (n.nodeType === 1 && n.tagName !== 'BR' && n.tagName !== 'svg') walk(n);
     });
     walk(el);
     return el.querySelectorAll('.w > span');
   }
+
+  function showNote(n) {
+    gsap.to(n, { opacity: 1, y: 0, duration: .6, ease: 'power2.out' });
+    gsap.to(n.querySelectorAll('path'), { strokeDashoffset: 0, duration: .7, delay: .35, ease: 'power2.out' });
+  }
+  document.querySelectorAll('[data-note]').forEach(n => {
+    gsap.set(n, { opacity: 0, y: 12 });
+    gsap.set(n.querySelectorAll('path'), { strokeDasharray: 1, strokeDashoffset: 1 });
+    if (!n.closest('.hero')) ScrollTrigger.create({ trigger: n, start: 'top 84%', once: true, onEnter: () => showNote(n) });
+  });
+
+  const skLine = document.querySelector('.skart .line'), skTip = document.querySelector('.skart circle'), skLen = skLine.getTotalLength(), sk = { a: 0 };
+  gsap.set('.skart > svg path', { strokeDasharray: 1, strokeDashoffset: 1 });
+  gsap.timeline({ scrollTrigger: { trigger: '.skart', start: 'top 82%', end: 'top 28%', scrub: .6 } })
+    .to(sk, { a: 1, duration: 3, ease: 'none', onUpdate: () => {
+      skLine.style.strokeDashoffset = 1 - sk.a;
+      const pt = skLine.getPointAtLength(sk.a * skLen);
+      skTip.setAttribute('cx', pt.x); skTip.setAttribute('cy', pt.y); skTip.setAttribute('opacity', sk.a > 0 && sk.a < 1 ? 1 : 0);
+    } })
+    .to('.skart .win', { strokeDashoffset: 0, duration: 1, ease: 'none' });
 
   gsap.to('.progress', { scaleX: 1, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: true } });
 
@@ -579,7 +720,9 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
     .to('.intro', { yPercent: -100, duration: .9, ease: 'expo.inOut', onComplete: () => root.classList.remove('intro-on') }, '>-0.25')
     .to(heroWords, { yPercent: 0, duration: 1.4, stagger: 0.07 }, '>-0.45')
     .to('.hero .tag', { y: 0, opacity: 1, duration: .8, stagger: .06 }, '<0.15')
-    .to('.hero [data-fade], .nav, .scrollcue', { y: 0, opacity: 1, duration: 1, stagger: .1 }, '<0.3');
+    .to('.hero [data-fade], .nav, .scrollcue', { y: 0, opacity: 1, duration: 1, stagger: .1 }, '<0.3')
+    .fromTo('.hand .ul path', { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: .7, ease: 'power2.out', clearProps: 'strokeDasharray,strokeDashoffset' }, '<0.5')
+    .add(() => showNote(document.querySelector('.hero .note')), '<0.3');
 
   gsap.to('.hero-inner', { yPercent: -14, opacity: 0.15, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
 
