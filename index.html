@@ -170,6 +170,9 @@ h2.big { font-weight: 620; font-size: clamp(40px, 7.4vw, 116px); line-height: .9
 .eq b:nth-child(2) { animation-delay: -.3s; } .eq b:nth-child(3) { animation-delay: -.6s; } .eq b:nth-child(4) { animation-delay: -.15s; }
 @keyframes eq { 0%, 100% { height: 25%; } 50% { height: 100%; } }
 
+.art.notch img.shot { position: absolute; top: 0; left: 50%; width: 112%; margin-left: -56%; max-width: none; height: auto; }
+.art.ghar img.shot { position: absolute; top: 9%; left: 50%; width: 58%; margin-left: -29%; max-width: none; height: auto; border-radius: 22px; border: 5px solid #0a0a0c; box-shadow: 0 24px 60px rgba(0,0,0,.5); z-index: 1; }
+.art.live img.shot { width: 96%; border-radius: 0; box-shadow: none; animation: none; }
 .art.notch { background: linear-gradient(160deg, #22222c, #0c0c11); align-items: start; }
 .mac { width: 80%; margin-top: 9%; aspect-ratio: 16/10; border-radius: 14px 14px 0 0; border: 1px solid rgba(255,255,255,.12); border-bottom: 0; background: linear-gradient(160deg, #2b3350, #15182a); position: relative; }
 .mac .n { position: absolute; left: 50%; top: 0; translate: -50% 0; width: 20%; height: 7%; background: #000; border-radius: 0 0 10px 10px; overflow: hidden; display: grid; gap: 8%; align-content: start; padding: 0 5%; animation: notch 6s cubic-bezier(.3,1.2,.4,1) infinite; }
@@ -250,6 +253,7 @@ h2.big { font-weight: 620; font-size: clamp(40px, 7.4vw, 116px); line-height: .9
   .app.on .info { opacity: 1; transition-delay: .28s; }
   .app .art { position: absolute; top: 0; right: 0; bottom: 0; left: 0; min-height: 0; transition: left .7s cubic-bezier(.2,.8,.2,1), filter .5s; filter: saturate(.55) brightness(.62); }
   .app.on .art { left: var(--iw); filter: none; }
+  .art.live img.shot { position: absolute; left: 6%; top: 50%; margin-top: -52%; width: 150%; max-width: none; }
   .app .v { display: block; position: absolute; left: 22px; bottom: 24px; z-index: 2; writing-mode: vertical-rl; rotate: 180deg; font-weight: 620; font-size: 27px; line-height: 1; letter-spacing: -.03em; white-space: nowrap; transition: opacity .25s .2s; }
   .app.on .v { opacity: 0; transition-delay: 0s; }
   .app:not(.on) .eq { opacity: 0; }
@@ -281,6 +285,7 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
   .scrollcue { display: none; }
   .app { grid-template-columns: 1fr; }
   .app .art { order: -1; }
+  .art.notch { min-height: 0; aspect-ratio: 4 / 3; }
   .app .idx { margin-bottom: 22px; }
   .stats { grid-template-columns: 1fr; }
   .stat, .stat + .stat { padding: 24px 0; border-left: 0; border-bottom: 1px solid var(--line); }
@@ -420,7 +425,7 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
             <p class="d">Turns any video into a live wallpaper for your desktop, lock screen and screen saver, with sound.</p>
             <span class="go">Visit StayLive <span class="dot"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
           </div>
-          <div class="art live"><img src="assets/staylive.png" alt="" width="120" height="120"><div class="eq" aria-hidden="true"><b></b><b></b><b></b><b></b></div></div>
+          <div class="art live"><img class="shot" src="assets/shots/staylive.webp" alt="StayLive app window showing a featured live wallpaper and the Now Showing row" width="1400" height="980" loading="lazy"></div>
         </a>
         <a class="app" href="https://notchlist.pradyumnagarg.com/" data-tilt data-fade>
           <span class="v" aria-hidden="true">NotchList</span>
@@ -431,7 +436,7 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
             <p class="d">A priority list that lives in the MacBook notch: one-liners, the links that go with them, and shortcuts into Claude Code sessions.</p>
             <span class="go">Visit NotchList <span class="dot"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
           </div>
-          <div class="art notch" aria-hidden="true"><div class="mac"><div class="n"><u></u><u></u><u></u><u></u></div></div></div>
+          <div class="art notch"><img class="shot pin" src="assets/shots/notchlist.webp" alt="NotchList panel open under the MacBook notch with three open priorities and two done" width="1040" height="750" loading="lazy"></div>
         </a>
         <a class="app" href="https://kharcha.pradyumnagarg.com/" data-tilt data-fade>
           <span class="v" aria-hidden="true">Ghar Kharcha</span>
@@ -442,7 +447,7 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
             <p class="d">A simple monthly household expense tracker that a whole family can share from their phones.</p>
             <span class="go">Open Ghar Kharcha <span class="dot"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
           </div>
-          <div class="art ghar" aria-hidden="true"><div class="bars"><i style="height:45%"></i><i style="height:80%"></i><i style="height:60%"></i><i style="height:95%"></i><i style="height:70%"></i></div><div class="rupee">₹</div></div>
+          <div class="art ghar"><div class="bars" aria-hidden="true"><i style="height:45%"></i><i style="height:80%"></i><i style="height:60%"></i><i style="height:95%"></i><i style="height:70%"></i></div><img class="shot pin" src="assets/shots/gharkharcha.webp" alt="Ghar Kharcha showing money left this month, bills still to pay and bills paid" width="700" height="1400" loading="lazy"></div>
         </a>
       </div>
     </div>
@@ -783,7 +788,7 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
   });
 
 
-  gsap.utils.toArray('.art > img, .art > .mac, .art > .rupee').forEach(el => gsap.fromTo(el, { yPercent: 8 }, { yPercent: -8, ease: 'none', scrollTrigger: { trigger: el.parentElement, start: 'top bottom', end: 'bottom top', scrub: true } }));
+  gsap.utils.toArray('.art > img:not(.pin), .art > .rupee').forEach(el => gsap.fromTo(el, { yPercent: 8 }, { yPercent: -8, ease: 'none', scrollTrigger: { trigger: el.parentElement, start: 'top bottom', end: 'bottom top', scrub: true } }));
 
   const sign = document.querySelector('.wordmark .note');
   gsap.set(sign, { opacity: 0, y: 12 });
