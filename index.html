@@ -4,16 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pradyumna Garg — I wanted to design buildings. I ended up building software.</title>
-<meta name="description" content="Pradyumna Garg is a software engineer in Pune who builds small, free, open-source apps for everyday annoyances: StayLive, NotchList and Ghar Kharcha.">
+<meta name="description" content="Pradyumna Garg is a senior software engineer in Pune who builds small, free, open-source apps for everyday annoyances: StayLive, NotchList and Ghar Kharcha.">
 <link rel="canonical" href="https://pradyumnagarg.com/">
 <meta property="og:url" content="https://pradyumnagarg.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Pradyumna Garg — I wanted to design buildings. I ended up building software.">
-<meta property="og:description" content="Software engineer in Pune. Small, free, open-source apps for everyday annoyances.">
+<meta property="og:description" content="Senior software engineer in Pune. Small, free, open-source apps for everyday annoyances.">
 <meta name="twitter:card" content="summary">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#08080a">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308080a'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='-apple-system,Helvetica,Arial,sans-serif' font-size='34' font-weight='700' fill='%23f5f5f7'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -24,9 +26,9 @@
   "@type": "Person",
   "name": "Pradyumna Garg",
   "url": "https://pradyumnagarg.com/",
-  "jobTitle": "Software engineer",
+  "jobTitle": "Senior software engineer",
   "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressCountry": "IN" },
-  "sameAs": ["https://github.com/PradyumnaGarg", "https://pradyumnagarg.hashnode.dev"]
+  "sameAs": ["https://github.com/PradyumnaGarg", "https://pradyumnagarg.hashnode.dev", "https://www.linkedin.com/in/pradyumnagarg/", "https://www.instagram.com/pgveteran/"]
 }
 </script>
 <style>
@@ -108,6 +110,11 @@ h1 .serif { font-size: 1.06em; letter-spacing: -.04em; }
 .btn.solid { background: var(--text); color: var(--bg); border-color: var(--text); }
 .btn.solid .dot { background: var(--bg); color: var(--text); }
 .btn.line:hover { border-color: var(--accent); }
+.btn.ico { gap: 0; padding: 0 16px; height: 54px; min-width: 54px; justify-content: center; }
+.btn.ico > svg { width: 20px; height: 20px; flex: none; }
+.btn.ico .nm { max-width: 0; opacity: 0; overflow: hidden; white-space: nowrap; transition: max-width .45s cubic-bezier(.2,.8,.2,1), opacity .3s, margin .45s cubic-bezier(.2,.8,.2,1); }
+.btn.ico:hover, .btn.ico:focus-visible { color: var(--accent); }
+.btn.ico:hover .nm, .btn.ico:focus-visible .nm { max-width: 110px; opacity: 1; margin-left: 10px; }
 .scrollcue { position: absolute; right: var(--gutter); top: 50%; z-index: 1; writing-mode: vertical-rl; color: var(--faint); display: flex; align-items: center; gap: 14px; }
 .scrollcue::after { content: ""; width: 1px; height: 64px; background: linear-gradient(var(--faint), transparent); animation: cue 2s ease-in-out infinite; transform-origin: top; }
 @keyframes cue { 0% { transform: scaleY(0); } 50% { transform: scaleY(1); } 100% { transform: scaleY(1); opacity: 0; } }
@@ -184,15 +191,14 @@ h2.big { font-weight: 620; font-size: clamp(40px, 7.4vw, 116px); line-height: .9
 .bars i:nth-child(2) { animation-delay: -.9s; } .bars i:nth-child(3) { animation-delay: -1.8s; } .bars i:nth-child(4) { animation-delay: -2.7s; } .bars i:nth-child(5) { animation-delay: -3.6s; }
 @keyframes grow { from { scale: 1 .45; } to { scale: 1 1; } }
 
-.xp { position: relative; }
-.xp .rail { position: absolute; left: 0; top: 0; bottom: 0; width: 1px; background: var(--line); }
-.xp .rail i { position: absolute; inset: 0; background: linear-gradient(var(--accent), var(--accent-2)); transform-origin: top; transform: scaleY(0); }
-.role { position: relative; display: grid; grid-template-columns: 220px 1fr; gap: 24px; padding: clamp(28px, 3.6vw, 48px) 0 clamp(28px, 3.6vw, 48px) clamp(24px, 4vw, 56px); border-bottom: 1px solid var(--line); }
-.role::before { content: ""; position: absolute; left: -4px; top: calc(clamp(28px, 3.6vw, 48px) + 10px); width: 9px; height: 9px; border-radius: 50%; background: var(--bg); border: 1px solid var(--accent); }
-.when { color: var(--faint); font: 500 13px/1.8 var(--mono); letter-spacing: .03em; text-transform: uppercase; }
-.role h3 { margin: 0; font-size: clamp(28px, 3.6vw, 52px); line-height: 1; letter-spacing: -.04em; font-weight: 620; }
-.role .what { color: var(--accent); font-family: var(--serif); font-style: italic; font-size: clamp(19px, 1.8vw, 24px); margin: 10px 0 12px; }
-.role p { margin: 0; color: var(--muted); max-width: 620px; }
+.xrow { position: relative; display: grid; grid-template-columns: 56px minmax(0, 1.1fr) minmax(0, 1fr) auto; gap: clamp(16px, 2.4vw, 32px); align-items: center; padding: clamp(18px, 2.2vw, 28px) 0; border-top: 1px solid var(--line); }
+.xrow:last-child { border-bottom: 1px solid var(--line); }
+.xrow .logo { width: 56px; height: 56px; border-radius: 14px; display: grid; place-items: center; background: var(--surface-2); border: 1px solid var(--line); font-weight: 650; font-size: 22px; letter-spacing: -.03em; overflow: hidden; }
+.xrow .logo img { width: 100%; height: 100%; object-fit: contain; padding: 9px; }
+.xrow .logo.full img { padding: 0; }
+.xrow h3 { margin: 0; font-size: clamp(24px, 2.8vw, 40px); line-height: 1; letter-spacing: -.04em; font-weight: 620; }
+.xrow .what { color: var(--accent); font-family: var(--serif); font-style: italic; font-size: clamp(18px, 1.7vw, 23px); }
+.when { color: var(--faint); font: 500 13px/1.6 var(--mono); letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; }
 
 .skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
 .group { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: clamp(22px, 2.6vw, 32px); }
@@ -249,21 +255,24 @@ h2.big { font-weight: 620; font-size: clamp(40px, 7.4vw, 116px); line-height: .9
   .app:not(.on) .eq { opacity: 0; }
 }
 
-.sk { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: clamp(28px, 5vw, 80px); align-items: end; }
+.sk { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.6fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
 .sk h2.big { margin-bottom: 24px; }
 .sk p { margin: 0 0 22px; color: var(--muted); max-width: 400px; }
 .sk .soon { color: var(--faint); display: inline-flex; padding: 9px 13px; border: 1px solid var(--line-strong); border-radius: 999px; }
-.skart > svg { width: 100%; height: auto; display: block; overflow: visible; }
-.skart > svg path { fill: none; stroke: var(--chalk); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.skart > svg path.win { stroke-width: 1.2; opacity: .7; }
-.skart > svg circle { fill: var(--accent); }
+.stack { position: relative; aspect-ratio: 16 / 10; --p: 1; }
+.stack img { position: absolute; left: 50%; top: 50%; width: 31%; aspect-ratio: 4 / 5; object-fit: cover; background: #fff; padding: 1.2%; border-radius: 4px; box-shadow: 0 18px 40px rgba(0,0,0,.55); transform: translate(-50%, -50%) translate(calc(var(--x) * var(--p)), calc(var(--y) * var(--p))) rotate(calc(var(--r0) + (var(--r1) - var(--r0)) * var(--p))); transition: scale .35s cubic-bezier(.2,.8,.2,1); }
+.stack img:hover { scale: 1.06; z-index: 2; }
 
 footer { position: relative; overflow: hidden; border-top: 1px solid var(--line); padding-top: clamp(80px, 10vw, 150px); background: radial-gradient(900px 500px at 50% 120%, rgba(157,184,255,.12), transparent 65%); }
 footer h2 { font-weight: 620; font-size: clamp(44px, 8.4vw, 132px); line-height: .92; letter-spacing: -.05em; margin: 0 0 22px; }
 footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size: clamp(17px, 1.6vw, 20px); }
 .foot { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; color: var(--faint); margin-top: clamp(60px, 8vw, 110px); padding-bottom: 22px; }
-.wordmark { font-weight: 700; font-size: 20.5vw; line-height: .74; letter-spacing: -.07em; white-space: nowrap; margin: 2vw 0 -2.6vw -0.8vw; color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,.3); user-select: none; }
-.wordmark .ch { display: inline-block; will-change: transform; }
+.wordmark { position: relative; margin: 1vw -0.6vw 0; user-select: none; }
+.wordmark svg.name { display: block; width: 100%; height: auto; overflow: visible; }
+.wordmark text { font: 700 200px var(--sans); letter-spacing: -.07em; fill: none; stroke: var(--chalk); stroke-opacity: .5; stroke-width: 1.3; stroke-linejoin: round; }
+.wordmark tspan { pointer-events: all; transition: fill .35s, stroke .35s, stroke-opacity .35s; }
+.wordmark tspan:hover { fill: var(--accent); stroke: var(--accent); stroke-opacity: 1; transition-duration: .08s; }
+.wordmark .note { right: 3%; top: -6px; --r: -4deg; }
 
 @media (max-width: 860px) {
   .links .opt { display: none; }
@@ -275,9 +284,13 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
   .app .idx { margin-bottom: 22px; }
   .stats { grid-template-columns: 1fr; }
   .stat, .stat + .stat { padding: 24px 0; border-left: 0; border-bottom: 1px solid var(--line); }
-  .role { grid-template-columns: 1fr; gap: 8px; }
+  .xrow { grid-template-columns: 48px 1fr; gap: 4px 16px; }
+  .xrow .logo { width: 48px; height: 48px; grid-row: span 3; align-self: start; }
+  .xrow .what, .xrow .when { grid-column: 2; }
   .skills { grid-template-columns: 1fr; }
   .journey, .sk { grid-template-columns: 1fr; }
+  .stack { aspect-ratio: 4 / 3; margin-top: 10px; }
+  .stack img { width: 38%; }
   .jhead { position: relative; top: 0; }
   .jhead .note { margin: 14px 0 8px; }
   .steps li { grid-template-columns: 1fr; gap: 8px; }
@@ -286,7 +299,9 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
   .hero .note { margin: -12px 0 20px; }
   h1 br { display: none; }
   .ctas .note { order: 3; width: 100%; margin: 4px 0 0; }
-  .role .note { margin-top: 12px; }
+  .ctas .btn.solid { flex: 1 1 100%; justify-content: space-between; }
+  .wordmark .note { margin: 0 0 10px; }
+  .xrow .note { grid-column: 1 / -1; margin-top: 10px; }
   .posts a { grid-template-columns: 1fr auto; gap: 8px 16px; }
   .posts time { grid-column: 1 / -1; }
 }
@@ -324,7 +339,7 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
     <div class="scrollcue mono" aria-hidden="true">Scroll</div>
     <div class="hero-inner inner">
       <div class="tags">
-        <span class="tag"><span class="live"></span>Software engineer</span>
+        <span class="tag"><span class="live"></span>Senior software engineer</span>
         <span class="tag">Pune, India</span>
         <span class="tag">Maker of small apps</span>
       </div>
@@ -333,10 +348,12 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
         <span class="note" data-note style="right: 3%; bottom: 24%; --r: -5deg"><svg viewBox="0 0 46 30" class="fl" style="--a: 45deg" aria-hidden="true"><path pathLength="1" d="M2 20 C14 4 30 4 43 16 M43 16 l-10 -1 M43 16 l0 -10"/></svg><span>usually over a weekend</span></span>
       </div>
       <div class="hero-row">
-        <p class="lede" data-fade>I'm Pradyumna, a <b>software engineer at Contentstack</b>, based in Pune. I nearly became an architect, and I still treat code like a drawing: something worth getting right. After work I make <b>small, free apps</b> for the people around me.</p>
+        <p class="lede" data-fade>I'm Pradyumna, a <b>senior software engineer at Contentstack</b>, based in Pune. I nearly became an architect, and I still treat code like a drawing: something worth getting right. After work I make <b>small, free apps</b> for the people around me.</p>
         <div class="ctas" data-fade>
-          <a class="btn solid" href="#apps" data-magnet>See what I've built <span class="dot"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
-          <a class="btn line" href="https://github.com/PradyumnaGarg" rel="me" data-magnet>GitHub <span class="dot"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+          <a class="btn solid" href="#apps">See what I've built <span class="dot"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+          <a class="btn line ico" href="https://github.com/PradyumnaGarg" rel="me" aria-label="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="nm">GitHub</span></a>
+      <a class="btn line ico" href="https://www.linkedin.com/in/pradyumnagarg/" rel="me noopener" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><circle cx="3.4" cy="3.5" r="1.7"/><rect x="2" y="6.3" width="2.8" height="7.7"/><path d="M6.9 6.3h2.7v1.1c.5-.8 1.4-1.3 2.6-1.3 2.1 0 2.9 1.3 2.9 3.6V14h-2.8v-3.9c0-1-.4-1.6-1.2-1.6-.9 0-1.4.6-1.4 1.7V14H6.9z"/></svg><span class="nm">LinkedIn</span></a>
+      <a class="btn line ico" href="https://www.instagram.com/pgveteran/" rel="me noopener" target="_blank" aria-label="Instagram"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1.8" y="1.8" width="12.4" height="12.4" rx="3.6"/><circle cx="8" cy="8" r="2.9"/><circle cx="11.7" cy="4.3" r=".6" fill="currentColor" stroke="none"/></svg><span class="nm">Instagram</span></a>
         </div>
       </div>
     </div>
@@ -378,7 +395,7 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
         </div>
         <ol class="steps">
           <li data-fade><time>2020</time><div><h3>First job, in Indore</h3><p>College was mostly theory, and it never really stuck with me. Building did. I joined a small startup and worked on bookkeeping, e-learning, fitness and a blockchain document checker, for real clients with real deadlines. I also started interviewing and mentoring there. After three years I wanted to know what happens to a product after it is handed over.</p></div></li>
-          <li data-fade><time>2023</time><div><h3>FlytBase, in Pune</h3><p>One product, used every day, for fleets of drones. I worked close to the hardware: live dashboards, video streaming, and the design system other developers built on. This is where I stopped wondering whether I could build something. I can, once I decide to.</p></div></li>
+          <li data-fade><time>2023</time><div><h3>FlytBase, in Pune</h3><p>One product, used every day, for fleets of drones. I worked close to the hardware: live dashboards, video streaming, and the design system other developers built on. I also led parts of the move from Angular to React and ran our releases. This is where I stopped wondering whether I could build something. I can, once I decide to.</p></div></li>
           <li data-fade><time>2025</time><div><h3>Contentstack</h3><p>I joined for the team: engineers more senior than me, working on things I wanted to learn. It also gave me more time for my family. Here I see the side of software I hadn't before: releases, versioning, open source, security, and traffic large enough that small mistakes matter.</p></div></li>
           <li data-fade><time>2026</time><div><h3>My own apps</h3><p>Every live wallpaper app I liked was paid, so I made StayLive. People kept asking how my desktop was moving, and that was encouragement enough to keep going. NotchList came from juggling too many things at once. Ghar Kharcha replaced my father's Excel sheet, and he actually uses it.</p></div></li>
         </ol>
@@ -437,32 +454,27 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
       <div class="rel">
         <h2 class="big" data-split>Six years,<br>three <span class="serif">teams.</span></h2>
       </div>
-      <div class="xp">
-        <div class="rail" aria-hidden="true"><i></i></div>
-        <div class="role" data-fade>
-          <div class="when">2025 — now<br>Pune</div>
-          <div>
-            <h3>Contentstack</h3>
-            <div class="what">Software engineer</div>
-            <p>Full-stack product engineering on an enterprise content platform, from APIs and access control to the interfaces built on top of them.</p>
-          </div>
+      <div class="xpl">
+        <div class="xrow" data-fade>
+          <span class="logo" aria-hidden="true"><img src="assets/logos/contentstack.png" alt="" width="56" height="56" loading="lazy"></span>
+          <h3>Contentstack</h3>
+          <span class="what">Senior software engineer</span>
+          <span class="when">2025 — now · Pune</span>
+          
         </div>
-        <div class="role" data-fade>
-          <div class="when">2023 — 2025<br>Pune</div>
-          <div>
-            <h3>FlytBase</h3>
-            <div class="what">Software development engineer</div>
-            <p>Drone operations platform: the Angular to React migration, real-time systems and platform features. Also ran releases and served as Scrum Master.</p>
-          </div>
+        <div class="xrow" data-fade>
+          <span class="logo full" aria-hidden="true"><img src="assets/logos/flytbase.png" alt="" width="56" height="56" loading="lazy"></span>
+          <h3>FlytBase</h3>
+          <span class="what">Software development engineer</span>
+          <span class="when">2023 — 2025 · Pune</span>
+          
         </div>
-        <div class="role" data-fade>
-          <div class="when">2020 — 2023<br>Indore</div>
-          <div>
-            <h3>Brain Inventory</h3>
-            <div class="what">Software developer</div>
-            <p>Client projects end to end: scoping, architecture, schema design and delivery. Employee of the year.</p>
-          </div>
-          <span class="note" data-note style="left: min(56%, 640px); top: 26%; --r: -4deg"><svg viewBox="0 0 46 30" class="fl" style="--a: 45deg" aria-hidden="true"><path pathLength="1" d="M2 20 C14 4 30 4 43 16 M43 16 l-10 -1 M43 16 l0 -10"/></svg><span>this one taught me to ship</span></span>
+        <div class="xrow" data-fade>
+          <span class="logo full" aria-hidden="true"><img src="assets/logos/braininventory.png" alt="" width="56" height="56" loading="lazy"></span>
+          <h3>Brain Inventory</h3>
+          <span class="what">Software developer</span>
+          <span class="when">2020 — 2023 · Indore</span>
+          <span class="note" data-note style="left: 150px; top: 100%; margin-top: 10px; --r: -3deg"><svg viewBox="0 0 46 30" class="fl" style="--a: 90deg" aria-hidden="true"><path pathLength="1" d="M2 20 C14 4 30 4 43 16 M43 16 l-10 -1 M43 16 l0 -10"/></svg><span>this one taught me to ship</span></span>
         </div>
       </div>
     </div>
@@ -474,9 +486,9 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
       <h2 class="big" data-split>The <span class="serif">toolbox.</span></h2>
       <div class="skills">
         <div class="group" data-fade><h3>Languages and front end</h3><div class="chips"><span>TypeScript</span><span>JavaScript</span><span>React</span><span>Angular</span><span>HTML and CSS</span><span>Swift and SwiftUI</span></div></div>
-        <div class="group" data-fade><h3>Back end</h3><div class="chips"><span>Node</span><span>NestJS</span><span>gRPC</span><span>REST</span><span>OPA and Rego</span></div></div>
+        <div class="group" data-fade><h3>Back end</h3><div class="chips"><span>Node</span><span>NestJS</span><span>Express</span><span>REST</span><span>gRPC</span><span>Microservices</span><span>OPA and Rego</span><span>Stripe, Razorpay and PayPal</span></div></div>
         <div class="group" data-fade><h3>Data and messaging</h3><div class="chips"><span>MongoDB</span><span>Redis</span><span>RabbitMQ</span><span>MQTT</span><span>WebSockets</span><span>WebRTC</span></div></div>
-        <div class="group" data-fade><h3>Infrastructure and tooling</h3><div class="chips"><span>Docker</span><span>AWS</span><span>Hyperledger Fabric</span><span>Git</span><span>End-to-end test tooling</span></div></div>
+        <div class="group" data-fade><h3>Infrastructure and tooling</h3><div class="chips"><span>Docker</span><span>Nginx</span><span>AWS EC2, S3 and SES</span><span>Hyperledger Fabric</span><span>Git</span><span>End-to-end test tooling</span></div></div>
       </div>
     </div>
   </section>
@@ -488,16 +500,19 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
       <div class="sk">
         <div>
           <h2 class="big" data-split>Also, I<br><span class="serif">draw.</span></h2>
-          <p data-fade>Buildings, mostly, in pencil. The sketchbook is getting a site of its own.</p>
+          <p data-fade>Buildings in perspective, mostly. An anime character now and then. The sketchbook is getting a site of its own.</p>
           <span class="soon mono" data-fade>Sketchbook · coming soon</span>
         </div>
         <div class="skart rel">
-          <svg viewBox="0 0 600 210" aria-hidden="true">
-            <path class="line" pathLength="1" d="M10 196 H58 V112 H78 V96 H130 V112 H150 V196 H120 V152 Q105 128 90 152 V196 H170 V72 L205 30 L240 72 V196 H262 V132 H330 V196 H350 V122 C350 74 382 62 400 38 C418 62 450 74 450 122 V196 H480 V92 H500 V72 H520 V92 H540 V196 H590"/>
-            <path class="win" pathLength="1" d="M88 112 H120 M190 92 H220 V116 H190 Z M190 136 H220 V160 H190 Z M276 148 H292 V166 H276 Z M302 148 H318 V166 H302 Z M384 196 V158 Q400 136 416 158 V196 M400 38 V20 M498 112 H522 V132 H498 Z M498 150 H522 V170 H498 Z"/>
-            <circle r="4" opacity="0"/>
-          </svg>
-          <span class="note" data-note style="right: 5%; bottom: -24%; --r: 3deg"><svg viewBox="0 0 46 30" class="fl" style="--a: 90deg" aria-hidden="true"><path pathLength="1" d="M2 20 C14 4 30 4 43 16 M43 16 l-10 -1 M43 16 l0 -10"/></svg><span>real ones coming soon</span></span>
+          <div class="stack">
+            <img src="assets/sketches/gabled-house.webp" alt="Pencil drawing of a gabled house" loading="lazy" style="--x: -75%; --y: 7%; --r1: -12deg; --r0: -7deg">
+            <img src="assets/sketches/bay-window.webp" alt="Pencil drawing of a bay window above two arched doorways" loading="lazy" style="--x: -45%; --y: -2%; --r1: -7deg; --r0: 5deg">
+            <img src="assets/sketches/narrow-lane.webp" alt="Pencil drawing of a narrow lane with figures walking" loading="lazy" style="--x: -15%; --y: -8%; --r1: -2deg; --r0: -3deg">
+            <img src="assets/sketches/luffy-gear-five.webp" alt="Pencil drawing of an anime character mid-laugh" loading="lazy" style="--x: 15%; --y: -10%; --r1: 3deg; --r0: 4deg; z-index: 1">
+            <img src="assets/sketches/corner-cafe.webp" alt="Pencil drawing of a corner cafe" loading="lazy" style="--x: 45%; --y: -2%; --r1: 7deg; --r0: 6deg">
+            <img src="assets/sketches/spired-building.webp" alt="Ink drawing of a building with two spires" loading="lazy" style="--x: 75%; --y: 7%; --r1: 12deg; --r0: -2deg">
+          </div>
+          <span class="note" data-note style="right: 2%; bottom: -12%; --r: 3deg"><svg viewBox="0 0 46 30" class="fl" style="--a: 90deg" aria-hidden="true"><path pathLength="1" d="M2 20 C14 4 30 4 43 16 M43 16 l-10 -1 M43 16 l0 -10"/></svg><span>a few from the sketchbook</span></span>
         </div>
       </div>
     </div>
@@ -542,12 +557,17 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
     <p class="s" data-fade>Found a bug in one of the apps, have an idea for the next one, or want to build something together? Email reaches me fastest.</p>
     <div class="ctas rel" data-fade>
       <span class="note" data-note style="left: 300px; top: -40px; --r: -7deg"><svg viewBox="0 0 46 30" class="fl" style="--a: -10deg" aria-hidden="true"><path pathLength="1" d="M2 20 C14 4 30 4 43 16 M43 16 l-10 -1 M43 16 l0 -10"/></svg><span>I do reply :)</span></span>
-      <a class="btn solid" href="mailto:pradumnagarg@gmail.com" data-magnet>pradumnagarg@gmail.com <span class="dot"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
-      <a class="btn line" href="https://github.com/PradyumnaGarg" rel="me" data-magnet>GitHub <span class="dot"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+      <a class="btn solid" href="mailto:pradumnagarg@gmail.com">pradumnagarg@gmail.com <span class="dot"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+      <a class="btn line ico" href="https://github.com/PradyumnaGarg" rel="me" aria-label="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="nm">GitHub</span></a>
+      <a class="btn line ico" href="https://www.linkedin.com/in/pradyumnagarg/" rel="me noopener" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><circle cx="3.4" cy="3.5" r="1.7"/><rect x="2" y="6.3" width="2.8" height="7.7"/><path d="M6.9 6.3h2.7v1.1c.5-.8 1.4-1.3 2.6-1.3 2.1 0 2.9 1.3 2.9 3.6V14h-2.8v-3.9c0-1-.4-1.6-1.2-1.6-.9 0-1.4.6-1.4 1.7V14H6.9z"/></svg><span class="nm">LinkedIn</span></a>
+      <a class="btn line ico" href="https://www.instagram.com/pgveteran/" rel="me noopener" target="_blank" aria-label="Instagram"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1.8" y="1.8" width="12.4" height="12.4" rx="3.6"/><circle cx="8" cy="8" r="2.9"/><circle cx="11.7" cy="4.3" r=".6" fill="currentColor" stroke="none"/></svg><span class="nm">Instagram</span></a>
     </div>
-    <div class="foot mono"><span>© 2026 Pradyumna Garg</span><span>Built by hand in Pune</span></div>
+    <div class="foot mono"><span>© 2026 Pradyumna Garg</span></div>
   </div>
-  <div class="wordmark" aria-hidden="true">Pradyumna</div>
+  <div class="wordmark" aria-hidden="true">
+    <span class="note"><span>thanks for scrolling</span><svg viewBox="0 0 46 30" style="--a: 45deg"><path pathLength="1" d="M2 20 C14 4 30 4 43 16 M43 16 l-10 -1 M43 16 l0 -10"/></svg></span>
+    <svg class="name" viewBox="0 0 1000 210"><text x="0" y="150"><tspan>P</tspan><tspan>r</tspan><tspan>a</tspan><tspan>d</tspan><tspan>y</tspan><tspan>u</tspan><tspan>m</tspan><tspan>n</tspan><tspan>a</tspan></text></svg>
+  </div>
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
@@ -612,6 +632,10 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
   }
   const tick = now => { if (visible) draw(now); if (!reduce) requestAnimationFrame(tick); };
   requestAnimationFrame(tick);
+
+  const wsvg = document.querySelector('.wordmark .name'), wtxt = wsvg.querySelector('text');
+  const fitName = () => { const b = wtxt.getBBox(); wsvg.setAttribute('viewBox', `${b.x - 2} -2 ${b.width + 4} 204`); };
+  fitName(); document.fonts.ready.then(fitName);
 
   const apps = [...document.querySelectorAll('.app')], wide = matchMedia('(min-width: 861px)');
   const pick = a => apps.forEach(x => x.classList.toggle('on', x === a));
@@ -698,15 +722,7 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
     if (!n.closest('.hero')) ScrollTrigger.create({ trigger: n, start: 'top 84%', once: true, onEnter: () => showNote(n) });
   });
 
-  const skLine = document.querySelector('.skart .line'), skTip = document.querySelector('.skart circle'), skLen = skLine.getTotalLength(), sk = { a: 0 };
-  gsap.set('.skart > svg path', { strokeDasharray: 1, strokeDashoffset: 1 });
-  gsap.timeline({ scrollTrigger: { trigger: '.skart', start: 'top 82%', end: 'top 28%', scrub: .6 } })
-    .to(sk, { a: 1, duration: 3, ease: 'none', onUpdate: () => {
-      skLine.style.strokeDashoffset = 1 - sk.a;
-      const pt = skLine.getPointAtLength(sk.a * skLen);
-      skTip.setAttribute('cx', pt.x); skTip.setAttribute('cy', pt.y); skTip.setAttribute('opacity', sk.a > 0 && sk.a < 1 ? 1 : 0);
-    } })
-    .to('.skart .win', { strokeDashoffset: 0, duration: 1, ease: 'none' });
+  gsap.fromTo('.stack', { '--p': 0 }, { '--p': 1, ease: 'none', scrollTrigger: { trigger: '.stack', start: 'top 88%', end: 'top 30%', scrub: .6 } });
 
   gsap.to('.progress', { scaleX: 1, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: true } });
 
@@ -744,7 +760,7 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
     if (el.closest('.hero')) return;
     const p = el.parentElement; if (!groups.has(p)) groups.set(p, []); groups.get(p).push(el);
   });
-  groups.forEach(els => els.forEach((el, i) => gsap.from(el, { y: 56, opacity: 0, duration: 1.2, ease: 'expo.out', delay: el.matches('.app, .role, .posts a') ? 0 : i * .08, scrollTrigger: { trigger: el, start: 'top 92%' } })));
+  groups.forEach(els => els.forEach((el, i) => gsap.from(el, { y: 56, opacity: 0, duration: 1.2, ease: 'expo.out', delay: el.matches('.app, .xrow, .posts a') ? 0 : i * .08, scrollTrigger: { trigger: el, start: 'top 92%' } })));
 
   const mWords = document.querySelector('[data-words]'), words = [];
   const wrap = node => [...node.childNodes].forEach(n => {
@@ -766,13 +782,14 @@ footer p.s { color: var(--muted); max-width: 520px; margin: 0 0 34px; font-size:
     gsap.to(o, { v: end, duration: 1.6, ease: 'power3.out', onUpdate: () => { el.textContent = Math.round(o.v); }, scrollTrigger: { trigger: el, start: 'top 92%' } });
   });
 
-  gsap.to('.xp .rail i', { scaleY: 1, ease: 'none', scrollTrigger: { trigger: '.xp', start: 'top 70%', end: 'bottom 60%', scrub: true } });
 
   gsap.utils.toArray('.art > img, .art > .mac, .art > .rupee').forEach(el => gsap.fromTo(el, { yPercent: 8 }, { yPercent: -8, ease: 'none', scrollTrigger: { trigger: el.parentElement, start: 'top bottom', end: 'bottom top', scrub: true } }));
 
-  const wm = document.querySelector('.wordmark');
-  wm.innerHTML = [...wm.textContent].map(c => `<span class="ch">${c}</span>`).join('');
-  gsap.from('.wordmark .ch', { yPercent: 60, opacity: 0, ease: 'expo.out', duration: 1.4, stagger: .05, scrollTrigger: { trigger: wm, start: 'top 98%' } });
+  const sign = document.querySelector('.wordmark .note');
+  gsap.set(sign, { opacity: 0, y: 12 });
+  gsap.set(sign.querySelectorAll('path'), { strokeDasharray: 1, strokeDashoffset: 1 });
+  gsap.set('.wordmark tspan', { strokeDasharray: 1100, strokeDashoffset: 1100 });
+  gsap.to('.wordmark tspan', { strokeDashoffset: 0, duration: 1.5, ease: 'power1.inOut', stagger: .17, scrollTrigger: { trigger: '.wordmark', start: 'top 88%', once: true }, onComplete: () => showNote(sign) });
 
   addEventListener('load', () => ScrollTrigger.refresh());
 })();
